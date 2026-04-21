@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NIAUNIVERSITYPANEL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13C2EDF4-1CE9-4E07-805F-0746EFF348C0}|NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL.csproj|d:\\niauniversitypanel\\niauniversitypanel\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{13C2EDF4-1CE9-4E07-805F-0746EFF348C0}|NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL.csproj|solutionrelative:niauniversitypanel\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13C2EDF4-1CE9-4E07-805F-0746EFF348C0}|NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL.csproj|d:\\niauniversitypanel\\niauniversitypanel\\views\\shared\\_universitylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13C2EDF4-1CE9-4E07-805F-0746EFF348C0}|NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL.csproj|solutionrelative:niauniversitypanel\\views\\shared\\_universitylayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13C2EDF4-1CE9-4E07-805F-0746EFF348C0}|NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL.csproj|d:\\niauniversitypanel\\niauniversitypanel\\controllers\\univerisitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13C2EDF4-1CE9-4E07-805F-0746EFF348C0}|NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL.csproj|solutionrelative:niauniversitypanel\\controllers\\univerisitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13C2EDF4-1CE9-4E07-805F-0746EFF348C0}|NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL.csproj|d:\\niauniversitypanel\\niauniversitypanel\\views\\univerisity\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{13C2EDF4-1CE9-4E07-805F-0746EFF348C0}|NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL.csproj|solutionrelative:niauniversitypanel\\views\\univerisity\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "NIAUNIVERSITYPANEL\\wwwroot\\css\\style.css",
+              "ToolTip": "D:\\NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "NIAUNIVERSITYPANEL\\wwwroot\\css\\style.css",
+              "ViewState": "AgIAABICAAAAAAAAAAAAAKADAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-20T18:31:58.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL\\Views\\Univerisity\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "NIAUNIVERSITYPANEL\\Views\\Univerisity\\Dashboard.cshtml",
+              "ToolTip": "D:\\NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL\\Views\\Univerisity\\Dashboard.cshtml",
+              "RelativeToolTip": "NIAUNIVERSITYPANEL\\Views\\Univerisity\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T18:05:57.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UniverisityController.cs",
+              "DocumentMoniker": "D:\\NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL\\Controllers\\UniverisityController.cs",
+              "RelativeDocumentMoniker": "NIAUNIVERSITYPANEL\\Controllers\\UniverisityController.cs",
+              "ToolTip": "D:\\NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL\\Controllers\\UniverisityController.cs",
+              "RelativeToolTip": "NIAUNIVERSITYPANEL\\Controllers\\UniverisityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:04:48.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_UniversityLayout.cshtml",
+              "DocumentMoniker": "D:\\NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL\\Views\\Shared\\_UniversityLayout.cshtml",
+              "RelativeDocumentMoniker": "NIAUNIVERSITYPANEL\\Views\\Shared\\_UniversityLayout.cshtml",
+              "ToolTip": "D:\\NIAUNIVERSITYPANEL\\NIAUNIVERSITYPANEL\\Views\\Shared\\_UniversityLayout.cshtml",
+              "RelativeToolTip": "NIAUNIVERSITYPANEL\\Views\\Shared\\_UniversityLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-20T18:01:00.684Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
